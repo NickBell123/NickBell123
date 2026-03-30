@@ -23,7 +23,7 @@ Aldershot, UK | Codecademy AI Skill Path (66% → Finish July ''25)
 
 **Pipeline:** Route Planner (OR-Tools), Pawnbroker Counterfeit AI, Crypto Trading Bots (Pionex DCA/TSLA).
 
-📫 Say hi: nick@crypto zimbow.com (update me!) | 🐦 [@CryptoZimbow](https://twitter.com/CryptoZimbow) | 🎯 Junior AI/ML roles
+📫 Say hi: nick.bell2008@gmail.com (update me!) | 🐦 [@CryptoZimbow](https://twitter.com/CryptoZimbow) | 🎯 Junior AI/ML roles
 
 ---
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NickBell123&layout=compact&theme=dark)
