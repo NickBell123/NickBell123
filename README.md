@@ -1,68 +1,68 @@
 # Nick Bell
 
-**Agent & automation engineer — Aldershot, UK**
+**Applied AI and automation engineer — Aldershot, UK**
 
-I build LLM agents that run unattended against real systems: live trading, market
-monitoring, and personal infrastructure. Most of it runs on a cron on hardware in
-my flat, and has done for months. I care about the unglamorous half — auth
-boundaries, failure paths, idempotency, and being honest about whether the thing
-actually worked.
+I get language models to do useful work inside real systems, then stay on the hook
+for whether they keep working. Most of it runs unattended on hardware in my flat:
+auth boundaries, failure paths, idempotency, and an honest answer to
+“did it actually work?”
 
-Self-taught, via HGV driving. I ship, then measure.
+Self-taught. Day job is HGV driving; the engineering practice is built around a
+3:30 start. I ship, then measure.
+
+Open to applied / forward-deployed / AI solutions roles — UK remote or London.
+
+📫 nick.bell2008@googlemail.com
 
 ---
 
-## What I'm building
+## Case studies
 
-### [claude-telegram](https://github.com/NickBell123/claude-telegram) · Python · MIT
-A Telegram bridge to the Claude Code CLI — full skill/MCP parity from a phone,
-plus a bearer-protected localhost push endpoint so cron jobs can DM me.
+### 1. [claude-telegram](https://github.com/NickBell123/claude-telegram) · Python · MIT
+Telegram bridge to the real Claude Code CLI — skills, MCP, hooks and
+working-directory semantics from a phone, plus a bearer-protected localhost
+push endpoint so cron can DM me.
 
-Wraps the real `claude` binary as a subprocess rather than reimplementing it, so
-skills, MCP servers, hooks and working-directory semantics behave exactly as they
-do in an interactive session. Streams `stream-json` output back via throttled
-in-place message edits.
+Wraps the official `claude` binary as a subprocess instead of reimplementing it.
+Streams `stream-json` back via throttled in-place edits. Single-operator auth
+boundary, per-chat asyncio locks with targeted cancellation, secret-safe
+logging. Pytest + GitHub Actions on every push.
 
-Single-operator auth boundary, per-chat `asyncio` locks with targeted
-cancellation, secret-safe logging, and pytest coverage of auth, rate limiting,
-push chunking, renderer streaming and subprocess cleanup — run on every push by
-GitHub Actions.
+Sibling: [grok-telegram](https://github.com/NickBell123/grok-telegram), same
+architecture for Grok Build.
 
-### Pionex AI Trader · Python · *private*
-Autonomous daily crypto-spot trading agent. Live since mid-2026 on a
-deliberately small $250 of real capital — enough that the failure modes are
-real, small enough that being wrong is tuition rather than damage. Scans the
-whole board each session, proposes and executes trades against the Pionex API,
-and reports to Telegram. Stops stay owner-managed by design — the agent doesn't
-get to talk me out of a risk limit.
+### 2. Paid client delivery · specialist drinks agency · live
+Took a client off Wix onto a static production site, migrated DNS, kept
+hosting/domain custody, and billed only against written estimates. Two paid
+invoices; unscoped work written off rather than invented. Site still live;
+I still operate it.
 
-### Polymarket Monitor · Python · *private*
-Daily read-only monitor for Polymarket cold-wallet and smart-money signals.
-Deliberately no execution path. Every call is scored against resolution: **8 of 9
-resolved correct so far**, on paper. It doesn't graduate to anything larger until
-20 markets have resolved — a small sample is not an edge.
+Repo stays private. Write-up on request. AI/automation for the same client
+is a separate, unscoped offer — not mixed into the site work.
 
-### Stock Research Workspace · TypeScript · *private*
-Portfolio tracker and research surface over a Convex backend. Daily cron
-generates trade proposals; an advisor agent runs on the Claude API against my
-actual holdings.
+### 3. Home lab as a production system
+Two-box setup: always-on Linux orchestrator (cron, Telegram control plane,
+cloud models) and a hibernated GPU worker for local inference. Routing policy,
+privacy split (local model sees images; cloud never gets pixels), and agents
+that have to succeed or fail cleanly while I am on shift.
 
-### [prompt-library](https://github.com/NickBell123/prompt-library) · TypeScript
-Local-first prompt manager. Next.js, Tailwind, shadcn/ui.
+One workload is a daily unattended agent against a live exchange API, small
+real capital, owner-managed risk limits, Telegram report. Another is a
+read-only market monitor that is not allowed an execution path until the
+sample is large enough to mean something.
+
+Architecture page on request. No public keys, IPs, or strategy write-ups.
 
 ---
 
 ## Working with
 
 `Python` `TypeScript` `Claude API / Agent SDK` `MCP` `asyncio` `pytest`
-`Convex` `Next.js` `systemd` `Linux` `SQL` `pandas`
+`Linux` `systemd` `SQL` `Next.js` `Convex`
 
 ---
 
 ## Currently
 
-Looking for forward-deployed / applied AI engineering work — the kind where the
-job is getting a model to do something useful inside somebody's real, messy
-system, and then staying on the hook for whether it keeps working.
-
-📫 nick.bell2008@googlemail.com
+Building a second paid automation (not another brochure site), then talking
+to implementation / solutions / forward-deployed teams.
